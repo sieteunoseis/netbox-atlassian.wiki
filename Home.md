@@ -1,5 +1,3 @@
-# NetBox Atlassian Plugin
-
 Welcome to the NetBox Atlassian Plugin documentation!
 
 This plugin displays [Jira](https://www.atlassian.com/software/jira) issues and [Confluence](https://www.atlassian.com/software/confluence) pages directly in [NetBox](https://netbox.dev/) Device and VirtualMachine detail pages, providing quick access to related documentation and tickets without leaving NetBox.
