@@ -7,6 +7,7 @@ This plugin displays [Jira](https://www.atlassian.com/software/jira) issues and 
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Search Fields](Search-Fields)
+- [Permissions](Permissions)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](https://github.com/sieteunoseis/netbox-atlassian/blob/main/CHANGELOG.md)
 
